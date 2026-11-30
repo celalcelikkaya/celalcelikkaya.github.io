@@ -310,7 +310,7 @@
   .pblock.solar .gal { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .pblock.solar .gimg { aspect-ratio: auto; display: block; background: transparent; }
   .pblock.solar .gimg img { display: block; width: 100%; height: auto; object-fit: cover; }
-  .pblock.solar .solar-desktop-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pblock.solar .solar-flyout-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 640px; margin-inline: auto; }
   .gtxt { padding: 20px 22px 24px; }
   .gtxt h4 { font: 700 18px/1.25 var(--f-display); margin: 0 0 8px; letter-spacing: -.005em; }
   .gtxt p { margin: 0; color: var(--muted); font-size: 15px; text-wrap: pretty; }
@@ -554,57 +554,35 @@
               <img src="win-solar-icon.png" alt="Win Solar app icon" data-bilingual-en="Win Solar app icon" data-bilingual-tr="Win Solar uygulama simgesi" width="48" height="48">
               <div><small data-bilingual-en="Windows desktop app" data-bilingual-tr="Windows masaüstü uygulaması">Windows desktop app</small><h3>Win Solar</h3></div>
             </div>
-            <p data-bilingual-en="Automatically switches Windows between light and dark themes based on local sunrise and sunset." data-bilingual-tr="Windows'un açık ve koyu temasını yerel gün doğumu ve gün batımına göre otomatik değiştirir.">Automatically switches Windows between light and dark themes based on local sunrise and sunset.</p>
+            <p data-bilingual-en="Switches Windows between light and dark with the sun, or with the light in your room: when the room gets dark, the light sensor notices and Windows rolls into dark mode. Native and lightweight, with a dynamic wallpaper, day and night profiles and one-click updates." data-bilingual-tr="Windows'u güneşe ya da odanızdaki ışığa göre açık ve koyu tema arasında geçirir: oda karardığında ışık sensörü fark eder ve Windows koyu moda kayar. Yerel ve hafif; dinamik duvar kağıdı, gündüz ve gece profilleri ve tek tıkla güncelleme.">Switches Windows between light and dark with the sun, or with the light in your room: when the room gets dark, the light sensor notices and Windows rolls into dark mode. Native and lightweight, with a dynamic wallpaper, day and night profiles and one-click updates.</p>
             <div class="tags">
-              <span>Windows</span>
-              <span data-bilingual-en="Desktop app" data-bilingual-tr="Masaüstü uygulaması">Desktop app</span>
-              <span data-bilingual-en="Sunrise / sunset scheduler" data-bilingual-tr="Gün doğumu / gün batımı zamanlayıcısı">Sunrise / sunset scheduler</span>
+              <span>Windows 11</span>
+              <span>C# · WPF</span>
+              <span data-bilingual-en="Light sensor" data-bilingual-tr="Işık sensörü">Light sensor</span>
+              <span data-bilingual-en="Sunrise / sunset" data-bilingual-tr="Gün doğumu / gün batımı">Sunrise / sunset</span>
             </div>
             <div class="btns">
-              <a class="btn solid" href="https://github.com/celalcelikkaya/win-solar/releases/latest/download/Setup.zip" target="_blank" rel="noopener" data-bilingual-en="Download for Windows" data-bilingual-tr="Windows için indir">Download for Windows</a>
+              <a class="btn solid" href="https://github.com/celalcelikkaya/win-solar/releases/latest" target="_blank" rel="noopener" data-bilingual-en="Download for Windows" data-bilingual-tr="Windows için indir">Download for Windows</a>
               <a class="btn" href="https://github.com/celalcelikkaya/win-solar" target="_blank" rel="noopener" data-bilingual-en="View on GitHub" data-bilingual-tr="GitHub'da görüntüle">View on GitHub</a>
             </div>
           </div>
-          <div class="shot" style="width:100%;max-width:320px;margin-inline:auto">
-            <img src="win-solar-night.png" width="355" height="629" alt="Win Solar in night mode" data-bilingual-en="Win Solar in night mode" data-bilingual-tr="Win Solar gece modunda" loading="lazy">
+          <div class="shot" style="width:100%;max-width:520px;margin-inline:auto">
+            <img src="win-solar-switch.gif" width="750" height="600" alt="Win Solar rolling Windows from light to dark mode" data-bilingual-en="Win Solar rolling Windows from light to dark mode" data-bilingual-tr="Win Solar, Windows'u açık moddan koyu moda geçiriyor" loading="lazy">
           </div>
         </article>
-        <div class="gal">
+        <div class="gal solar-flyout-gallery">
           <article class="gcard">
-            <div class="gimg"><img src="win-solar-light.png" width="359" height="649" alt="Win Solar light mode" data-bilingual-en="Win Solar light mode" data-bilingual-tr="Win Solar açık modda" loading="lazy"></div>
+            <div class="gimg"><img src="win-solar-flyout-dark.png" width="540" height="934" alt="Win Solar following the room light" data-bilingual-en="Win Solar following the room light" data-bilingual-tr="Win Solar oda ışığını izliyor" loading="lazy"></div>
             <div class="gtxt">
-              <h4 data-bilingual-en="Choose Auto, Light or Dark" data-bilingual-tr="Otomatik, Açık veya Koyu modu seçin">Choose Auto, Light or Dark</h4>
-              <p data-bilingual-en="Switch modes manually; Auto follows the sunrise and sunset schedule." data-bilingual-tr="Modları elle seçin; Otomatik modu gün doğumu ve gün batımını izler.">Switch modes manually; Auto follows the sunrise and sunset schedule.</p>
+              <h4 data-bilingual-en="Follows the room light" data-bilingual-tr="Oda ışığını izler">Follows the room light</h4>
+              <p data-bilingual-en="On PCs with a light sensor, a dark room means dark mode and a bright room means light mode." data-bilingual-tr="Işık sensörü olan bilgisayarlarda karanlık oda koyu mod, aydınlık oda açık mod demektir.">On PCs with a light sensor, a dark room means dark mode and a bright room means light mode.</p>
             </div>
           </article>
           <article class="gcard">
-            <div class="gimg"><img src="win-solar-settings-general.png" width="385" height="645" alt="Win Solar general settings" data-bilingual-en="Win Solar general settings" data-bilingual-tr="Win Solar genel ayarları" loading="lazy"></div>
+            <div class="gimg"><img src="win-solar-flyout-light.png" width="540" height="934" alt="Win Solar in light mode" data-bilingual-en="Win Solar in light mode" data-bilingual-tr="Win Solar açık modda" loading="lazy"></div>
             <div class="gtxt">
-              <h4 data-bilingual-en="Settings for your routine" data-bilingual-tr="Rutininize göre ayarlar">Settings for your routine</h4>
-              <p data-bilingual-en="Set language, time format and test the next transition." data-bilingual-tr="Dili ve saat biçimini seçin, sonraki geçişi deneyin.">Set language, time format and test the next transition.</p>
-            </div>
-          </article>
-          <article class="gcard">
-            <div class="gimg"><img src="win-solar-settings-timing.png" width="388" height="643" alt="Win Solar schedule settings" data-bilingual-en="Win Solar schedule settings" data-bilingual-tr="Win Solar zamanlama ayarları" loading="lazy"></div>
-            <div class="gtxt">
-              <h4 data-bilingual-en="Fine-tune switch timing" data-bilingual-tr="Geçiş zamanını ayarlayın">Fine-tune switch timing</h4>
-              <p data-bilingual-en="Choose switch timing, notifications, startup behavior and manual-mode reset." data-bilingual-tr="Geçiş zamanını, bildirimleri, başlangıç davranışını ve elle modun bitişini ayarlayın.">Choose switch timing, notifications, startup behavior and manual-mode reset.</p>
-            </div>
-          </article>
-        </div>
-        <div class="gal solar-desktop-gallery">
-          <article class="gcard">
-            <div class="gimg"><img src="win-solar-desktop-light.png" width="1438" height="958" alt="Win Solar on the Windows desktop in light mode" data-bilingual-en="Win Solar on the Windows desktop in light mode" data-bilingual-tr="Windows masaüstünde Win Solar açık modda" loading="lazy"></div>
-            <div class="gtxt">
-              <h4 data-bilingual-en="Win Solar on your Windows desktop" data-bilingual-tr="Windows masaüstünüzde Win Solar">Win Solar on your Windows desktop</h4>
-              <p data-bilingual-en="The floating panel shows the current schedule while you work." data-bilingual-tr="Yüzen panel, çalışırken geçerli zamanlamayı gösterir.">The floating panel shows the current schedule while you work.</p>
-            </div>
-          </article>
-          <article class="gcard">
-            <div class="gimg"><img src="win-solar-desktop-dark.png" width="1438" height="958" alt="Win Solar on the Windows desktop in dark mode" data-bilingual-en="Win Solar on the Windows desktop in dark mode" data-bilingual-tr="Windows masaüstünde Win Solar koyu modda" loading="lazy"></div>
-            <div class="gtxt">
-              <h4 data-bilingual-en="A desktop widget, not just a settings panel" data-bilingual-tr="Yalnızca ayar ekranı değil, masaüstü aracı">A desktop widget, not just a settings panel</h4>
-              <p data-bilingual-en="See the dark theme and live sunrise/sunset countdown in place." data-bilingual-tr="Koyu temayı ve gün doğumu/gün batımı geri sayımını masaüstünde görün.">See the dark theme and live sunrise/sunset countdown in place.</p>
+              <h4 data-bilingual-en="Auto, Light or Dark" data-bilingual-tr="Otomatik, Açık veya Koyu">Auto, Light or Dark</h4>
+              <p data-bilingual-en="Take over for a while; Auto comes back at the next sunrise or sunset." data-bilingual-tr="Bir süreliğine elle seçin; Otomatik mod bir sonraki gün doğumu ya da gün batımında geri gelir.">Take over for a while; Auto comes back at the next sunrise or sunset.</p>
             </div>
           </article>
         </div>
