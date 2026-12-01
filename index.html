@@ -6,7 +6,7 @@
 <title>Celal Çelikkaya</title>
 <meta name="description" content="Celal Çelikkaya is an independent developer building Chrome extensions, desktop and web apps, and websites.">
 <meta property="og:title" content="Celal Çelikkaya">
-<meta property="og:description" content="Chrome extensions, desktop and web apps, and websites: Delete & Edit Element, SSH Quick Commands, All Wallet, Win Solar, Orphanage Manager, Field Sales Tracker, Papa Radio and Bowler Beverage.">
+<meta property="og:description" content="Chrome extensions, desktop and web apps, and websites: Delete & Edit Element, SSH Quick Commands, All Wallet, Win Solar, Harbor, Orphanage Manager, Field Sales Tracker, Papa Radio and Bowler Beverage.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzA5MGEwZiIvPjxyZWN0IHg9IjMiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiNmZjdhODUiLz48cmVjdCB4PSI4LjIiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiNhNzhiZmEiLz48cmVjdCB4PSIxMy40IiB5PSI4IiB3aWR0aD0iMy44IiBoZWlnaHQ9IjE2IiByeD0iMS45IiBmaWxsPSIjMzRkMzk5Ii8+PHJlY3QgeD0iMTguNiIgeT0iOCIgd2lkdGg9IjMuOCIgaGVpZ2h0PSIxNiIgcng9IjEuOSIgZmlsbD0iI2ZmOGE0YyIvPjxyZWN0IHg9IjIzLjgiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiM5YjdiZDAiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -347,6 +347,14 @@
     .sec { padding-block: 40px; }
     .pblock.solar .gal { grid-template-columns: 1fr; }
   }
+  .pblock.harbor { --a: #ffd400; --b: #ffe566; }
+  .chip.harbor { --pulse: #ffd400; }
+  .pblock.harbor .shot video { display: block; width: 100%; height: auto; }
+  .pblock.harbor .gal { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pblock.harbor .gimg { aspect-ratio: auto; display: block; background: transparent; }
+  .pblock.harbor .gimg img { display: block; width: 100%; height: auto; object-fit: cover; }
+  @media (max-width: 900px) { .pblock.harbor .gal { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 480px) { .pblock.harbor .gal { grid-template-columns: 1fr; } }
   .pblock.orph { --a: #4fa87c; --b: #9bd3b6; }
   .pblock.orph .gal { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pblock.orph .gimg { aspect-ratio: auto; display: block; background: transparent; }
@@ -593,6 +601,54 @@
           </article>
         </div>
       </section>`;
+    var harborCard = `
+      <section class="pblock harbor" id="harbor">
+        <article class="proj harbor flip" style="--a:#ffd400;--b:#ffe566">
+          <div class="copy">
+            <div class="head">
+              <img src="harbor-icon.png" alt="Harbor app icon" data-bilingual-en="Harbor app icon" data-bilingual-tr="Harbor uygulama simgesi" width="48" height="48">
+              <div><small data-bilingual-en="Windows desktop app" data-bilingual-tr="Windows masaüstü uygulaması">Windows desktop app</small><h3>Harbor</h3></div>
+            </div>
+            <p data-bilingual-en="Moves or copies iPhone photos, videos and Live Photos to a Windows PC over USB, sorted into dated folders. Pick your years on a chart, and Move frees space on the phone only after each file is safely on the PC. Screenshots and WhatsApp images get their own folders, and an unplugged cable just pauses the transfer." data-bilingual-tr="iPhone fotoğraflarını, videolarını ve Live Photo'larını USB ile Windows bilgisayara taşır ya da kopyalar, tarihli klasörlere ayırır. Yılları grafikten seçersiniz; Taşı modu her dosya bilgisayara güvenle ulaştıktan sonra telefonda yer açar. Ekran görüntüleri ve WhatsApp görselleri kendi klasörlerine gider, kablo çıkarsa aktarım sadece bekler.">Moves or copies iPhone photos, videos and Live Photos to a Windows PC over USB, sorted into dated folders. Pick your years on a chart, and Move frees space on the phone only after each file is safely on the PC. Screenshots and WhatsApp images get their own folders, and an unplugged cable just pauses the transfer.</p>
+            <div class="tags">
+              <span>Windows 10 / 11</span>
+              <span>C# · WPF</span>
+              <span>iPhone</span>
+              <span data-bilingual-en="Resumes after unplug" data-bilingual-tr="Kablo çıkınca devam eder">Resumes after unplug</span>
+            </div>
+            <div class="btns">
+              <a class="btn solid" href="https://github.com/celalcelikkaya/harbor-releases/releases/latest" target="_blank" rel="noopener" data-bilingual-en="Download for Windows" data-bilingual-tr="Windows için indir">Download for Windows</a>
+              <a class="btn" href="https://github.com/celalcelikkaya/harbor-releases" target="_blank" rel="noopener" data-bilingual-en="View on GitHub" data-bilingual-tr="GitHub'da görüntüle">View on GitHub</a>
+            </div>
+          </div>
+          <div class="shot">
+            <video src="harbor-demo.mp4" poster="harbor-poster.webp" width="1280" height="936" autoplay muted loop playsinline preload="metadata" aria-label="Harbor demo: reading the iPhone, picking years, moving 930 files"></video>
+          </div>
+        </article>
+        <div class="gal">
+          <article class="gcard">
+            <div class="gimg"><img src="harbor-pick.webp" width="1280" height="936" alt="Harbor year picker" data-bilingual-en="Harbor year picker" data-bilingual-tr="Harbor yıl seçici" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="Pick your years" data-bilingual-tr="Yıllarınızı seçin">Pick your years</h4>
+              <p data-bilingual-en="A bar for every year shows where the photos are; drag across the bars to choose a range." data-bilingual-tr="Her yıl için bir çubuk fotoğrafların nerede olduğunu gösterir; aralık seçmek için çubukların üzerinde sürükleyin.">A bar for every year shows where the photos are; drag across the bars to choose a range.</p>
+            </div>
+          </article>
+          <article class="gcard">
+            <div class="gimg"><img src="harbor-transfer.webp" width="1280" height="936" alt="Harbor moving files" data-bilingual-en="Harbor moving files" data-bilingual-tr="Harbor dosyaları taşıyor" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="Every file checked" data-bilingual-tr="Her dosya kontrol edilir">Every file checked</h4>
+              <p data-bilingual-en="Each file lands on the PC first and leaves the phone only after the copy is complete, with a live log line for every one." data-bilingual-tr="Her dosya önce bilgisayara iner, kopya tamamlanınca telefondan çıkar; her biri için canlı bir log satırı yazılır.">Each file lands on the PC first and leaves the phone only after the copy is complete, with a live log line for every one.</p>
+            </div>
+          </article>
+          <article class="gcard">
+            <div class="gimg"><img src="harbor-done.webp" width="1280" height="936" alt="Harbor finished transfer" data-bilingual-en="Harbor finished transfer" data-bilingual-tr="Harbor aktarımı bitirdi" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="Room on the phone" data-bilingual-tr="Telefonda yer açılır">Room on the phone</h4>
+              <p data-bilingual-en="See how much space was freed, and run it again any time: files already on the PC are skipped." data-bilingual-tr="Ne kadar yer açıldığını görün ve istediğiniz zaman yeniden çalıştırın: bilgisayarda olan dosyalar atlanır.">See how much space was freed, and run it again any time: files already on the PC are skipped.</p>
+            </div>
+          </article>
+        </div>
+      </section>`;
     var radioBlock = document.getElementById('rad');
     var orphanageCard = `
       <section class="pblock orph" id="orphanage">
@@ -656,6 +712,7 @@
     if (radioBlock) {
       radioBlock.insertAdjacentHTML('beforebegin', thinkerbtcCard);
       radioBlock.insertAdjacentHTML('beforebegin', projectCard);
+      radioBlock.insertAdjacentHTML('beforebegin', harborCard);
       radioBlock.insertAdjacentHTML('beforebegin', orphanageCard);
       radioBlock.insertAdjacentHTML('beforebegin', fieldSalesCard);
     }
@@ -669,6 +726,15 @@
       var radioChip = chips.querySelector('a[href="#rad"]');
       if (radioChip) chips.insertBefore(winSolarChip, radioChip);
       else chips.appendChild(winSolarChip);
+    }
+    if (chips && !chips.querySelector('a[href="#harbor"]')) {
+      var harborChip = document.createElement('a');
+      harborChip.href = '#harbor';
+      harborChip.className = 'chip harbor';
+      harborChip.innerHTML = '<img src="harbor-icon.png" alt="">Harbor';
+      var afterSolar = chips.querySelector('a[href="#win-solar"]');
+      if (afterSolar) afterSolar.insertAdjacentElement('afterend', harborChip);
+      else chips.appendChild(harborChip);
     }
     if (chips && !chips.querySelector('a[href="#orphanage"]')) {
       var orphanageChip = document.createElement('a');
