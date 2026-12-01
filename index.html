@@ -6,7 +6,7 @@
 <title>Celal Çelikkaya</title>
 <meta name="description" content="Celal Çelikkaya is an independent developer building Chrome extensions, desktop and web apps, and websites.">
 <meta property="og:title" content="Celal Çelikkaya">
-<meta property="og:description" content="Chrome extensions, desktop and web apps, and websites: Delete & Edit Element, SSH Quick Commands, All Wallet, Win Solar, Harbor, Orphanage Manager, Field Sales Tracker, Papa Radio and Bowler Beverage.">
+<meta property="og:description" content="Chrome extensions, desktop and web apps, and websites: Delete & Edit Element, SSH Quick Commands, All Wallet, Win Solar, Harbor, Peekaboo, Orphanage Manager, Field Sales Tracker, Papa Radio and Bowler Beverage.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iIzA5MGEwZiIvPjxyZWN0IHg9IjMiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiNmZjdhODUiLz48cmVjdCB4PSI4LjIiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiNhNzhiZmEiLz48cmVjdCB4PSIxMy40IiB5PSI4IiB3aWR0aD0iMy44IiBoZWlnaHQ9IjE2IiByeD0iMS45IiBmaWxsPSIjMzRkMzk5Ii8+PHJlY3QgeD0iMTguNiIgeT0iOCIgd2lkdGg9IjMuOCIgaGVpZ2h0PSIxNiIgcng9IjEuOSIgZmlsbD0iI2ZmOGE0YyIvPjxyZWN0IHg9IjIzLjgiIHk9IjgiIHdpZHRoPSIzLjgiIGhlaWdodD0iMTYiIHJ4PSIxLjkiIGZpbGw9IiM5YjdiZDAiLz48L3N2Zz4=">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -355,6 +355,13 @@
   .pblock.harbor .gimg img { display: block; width: 100%; height: auto; object-fit: cover; }
   @media (max-width: 900px) { .pblock.harbor .gal { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 480px) { .pblock.harbor .gal { grid-template-columns: 1fr; } }
+  .pblock.peek { --a: #3d8bff; --b: #9cc4ff; }
+  .chip.peek { --pulse: #3d8bff; }
+  .pblock.peek .gal { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pblock.peek .gimg { aspect-ratio: auto; display: block; background: transparent; }
+  .pblock.peek .gimg img { display: block; width: 100%; height: auto; object-fit: cover; }
+  @media (max-width: 900px) { .pblock.peek .gal { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 480px) { .pblock.peek .gal { grid-template-columns: 1fr; } }
   .pblock.orph { --a: #4fa87c; --b: #9bd3b6; }
   .pblock.orph .gal { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pblock.orph .gimg { aspect-ratio: auto; display: block; background: transparent; }
@@ -649,6 +656,54 @@
           </article>
         </div>
       </section>`;
+    var peekabooCard = `
+      <section class="pblock peek" id="peekaboo">
+        <article class="proj peek" style="--a:#3d8bff;--b:#9cc4ff">
+          <div class="copy">
+            <div class="head">
+              <img src="peekaboo-icon.png" alt="Peekaboo app icon" data-bilingual-en="Peekaboo app icon" data-bilingual-tr="Peekaboo uygulama simgesi" width="48" height="48">
+              <div><small data-bilingual-en="Windows desktop app" data-bilingual-tr="Windows masaüstü uygulaması">Windows desktop app</small><h3>Peekaboo for Windows</h3></div>
+            </div>
+            <p data-bilingual-en="macOS-style full screen for Windows 11. When Chrome, Edge or File Explorer is maximized, Peekaboo slides the tabs, address bar and toolbars above the screen edge and hides the taskbar, so the page starts at the very top. Touch the top edge and they slide back down; move away and they hide again." data-bilingual-tr="Windows 11 için macOS tarzı tam ekran. Chrome, Edge ya da Dosya Gezgini tam ekrandayken Peekaboo sekmeleri, adres çubuğunu ve araç çubuklarını ekranın üstüne kaydırır, görev çubuğunu gizler; sayfa ekranın en üstünden başlar. Fareyi üst kenara götürün, geri kayarlar; uzaklaşın, yine gizlenirler.">macOS-style full screen for Windows 11. When Chrome, Edge or File Explorer is maximized, Peekaboo slides the tabs, address bar and toolbars above the screen edge and hides the taskbar, so the page starts at the very top. Touch the top edge and they slide back down; move away and they hide again.</p>
+            <div class="tags">
+              <span>Windows 11</span>
+              <span>C# · .NET 8</span>
+              <span>Chrome · Edge · Explorer</span>
+              <span data-bilingual-en="No admin rights" data-bilingual-tr="Yönetici izni gerekmez">No admin rights</span>
+            </div>
+            <div class="btns">
+              <a class="btn solid" href="https://github.com/celalcelikkaya/peekaboo-releases/releases/latest" target="_blank" rel="noopener" data-bilingual-en="Download for Windows" data-bilingual-tr="Windows için indir">Download for Windows</a>
+              <a class="btn" href="https://github.com/celalcelikkaya/peekaboo-releases" target="_blank" rel="noopener" data-bilingual-en="View on GitHub" data-bilingual-tr="GitHub'da görüntüle">View on GitHub</a>
+            </div>
+          </div>
+          <div class="shot">
+            <img src="peekaboo-demo.webp" width="960" height="600" alt="Peekaboo hiding the top part of a maximized browser, illustration" data-bilingual-en="Peekaboo hiding the top part of a maximized browser, illustration" data-bilingual-tr="Peekaboo tam ekran tarayıcının üst kısmını gizliyor, temsili çizim" loading="lazy">
+          </div>
+        </article>
+        <div class="gal">
+          <article class="gcard">
+            <div class="gimg"><img src="peekaboo-off.webp" width="960" height="600" alt="A maximized browser with Peekaboo off" data-bilingual-en="A maximized browser with Peekaboo off" data-bilingual-tr="Peekaboo kapalıyken tam ekran tarayıcı" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="Before" data-bilingual-tr="Önce">Before</h4>
+              <p data-bilingual-en="Tabs, address bar, bookmarks and the taskbar take a good slice of the screen." data-bilingual-tr="Sekmeler, adres çubuğu, yer imleri ve görev çubuğu ekranın epey bir kısmını kaplar.">Tabs, address bar, bookmarks and the taskbar take a good slice of the screen.</p>
+            </div>
+          </article>
+          <article class="gcard">
+            <div class="gimg"><img src="peekaboo-on.webp" width="960" height="600" alt="The same page with Peekaboo on" data-bilingual-en="The same page with Peekaboo on" data-bilingual-tr="Peekaboo açıkken aynı sayfa" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="After" data-bilingual-tr="Sonra">After</h4>
+              <p data-bilingual-en="The page fills the whole screen; everything is one touch of the top edge away." data-bilingual-tr="Sayfa tüm ekranı doldurur; her şey üst kenara bir dokunuş uzaklıkta.">The page fills the whole screen; everything is one touch of the top edge away.</p>
+            </div>
+          </article>
+          <article class="gcard">
+            <div class="gimg"><img src="peekaboo-menu.webp" width="960" height="600" alt="Peekaboo tray menu" data-bilingual-en="Peekaboo tray menu" data-bilingual-tr="Peekaboo tepsi menüsü" loading="lazy"></div>
+            <div class="gtxt">
+              <h4 data-bilingual-en="Lives in the tray" data-bilingual-tr="Tepside yaşar">Lives in the tray</h4>
+              <p data-bilingual-en="Left click to turn it on or off. Off or Quit puts every window and your taskbar setting back." data-bilingual-tr="Açıp kapatmak için sol tıklayın. Kapatınca ya da çıkınca her pencere ve görev çubuğu ayarınız eski hâline döner.">Left click to turn it on or off. Off or Quit puts every window and your taskbar setting back.</p>
+            </div>
+          </article>
+        </div>
+      </section>`;
     var radioBlock = document.getElementById('rad');
     var orphanageCard = `
       <section class="pblock orph" id="orphanage">
@@ -713,6 +768,7 @@
       radioBlock.insertAdjacentHTML('beforebegin', thinkerbtcCard);
       radioBlock.insertAdjacentHTML('beforebegin', projectCard);
       radioBlock.insertAdjacentHTML('beforebegin', harborCard);
+      radioBlock.insertAdjacentHTML('beforebegin', peekabooCard);
       radioBlock.insertAdjacentHTML('beforebegin', orphanageCard);
       radioBlock.insertAdjacentHTML('beforebegin', fieldSalesCard);
     }
@@ -735,6 +791,15 @@
       var afterSolar = chips.querySelector('a[href="#win-solar"]');
       if (afterSolar) afterSolar.insertAdjacentElement('afterend', harborChip);
       else chips.appendChild(harborChip);
+    }
+    if (chips && !chips.querySelector('a[href="#peekaboo"]')) {
+      var peekChip = document.createElement('a');
+      peekChip.href = '#peekaboo';
+      peekChip.className = 'chip peek';
+      peekChip.innerHTML = '<img src="peekaboo-icon.png" alt="">Peekaboo';
+      var afterHarbor = chips.querySelector('a[href="#harbor"]');
+      if (afterHarbor) afterHarbor.insertAdjacentElement('afterend', peekChip);
+      else chips.appendChild(peekChip);
     }
     if (chips && !chips.querySelector('a[href="#orphanage"]')) {
       var orphanageChip = document.createElement('a');
