@@ -20,7 +20,7 @@
 | **[Peekaboo for Windows](https://github.com/celalcelikkaya/peekaboo-releases)** | Windows desktop app: macOS-style full screen for Windows 11, hides the tabs and toolbars of maximized Chrome, Edge and File Explorer until the mouse touches the top edge. [Download for Windows](https://github.com/celalcelikkaya/peekaboo-releases/releases/latest) |
 | **[Orphanage Manager](https://github.com/celalcelikkaya/orphanage-manager)** | Web app: a fund, donation and accounting system for orphanages with multi-manager workflows, built on Google Apps Script and Google Sheets. [Download](https://github.com/celalcelikkaya/orphanage-manager/releases/latest/download/orphanage-manager-main.zip) |
 | **[Field Sales Tracker](https://github.com/celalcelikkaya/Field-sales-tracker)** | Web app: salesmen record sales, credit and payments from their phones while the owner sees everything live, with a customer registry and a full ledger, built on Google Apps Script and Google Sheets. [Live demo](https://celalcelikkaya.github.io/demo-field-sales.html) · [Download](https://github.com/celalcelikkaya/Field-sales-tracker/releases/download/v1.0.0/sales-dashboard-v1.0.0.zip) |
-| **[Papa Radio](https://www.paparadio.online)** | A radio web app that brings stations together in one place. |
+| **[Papa Radio](https://paparadio.online)** | Web and Android TV app: live radio from over 200 countries on phone, computer and TV, with live kids channels (Papa TV), a Drive mode for the car, a sleep timer and badges for listening. |
 | **[Bowler Beverage](https://www.bowlerbeverage.com)** | Business website for a Malawi beverage company. |
 
 
